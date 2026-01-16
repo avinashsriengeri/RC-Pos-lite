@@ -7,42 +7,42 @@ export default function CoreModules() {
       description: "Manage your business licensing with advanced control features for multi-store operations and feature activation.",
       features: ["Multi-store licensing", "Feature activation by tier", "Demo mode management", "Easy upgrades"],
       icon: "🔐",
-      image: "https://images.unsplash.com/photo-1633265486064-086b219458ec?w=800&q=80"
+      image: "/pos one platform/LicenceControl.webp"
     },
     {
       title: "Smart Inventory",
       description: "Real-time inventory tracking and management across all your locations with automated alerts and synchronization.",
       features: ["Real-time tracking", "Multi-store sync", "Auto alerts", "BOM support"],
       icon: "📦",
-      image: "https://images.unsplash.com/photo-1553413077-190dd305871c?w=800&q=80"
+      image: "/pos one platform/inventory.webp"
     },
     {
       title: "Flexible Billing",
       description: "Complete payment processing system supporting all payment methods with automated tax calculations and promotions.",
       features: ["All payment methods", "Tax automation", "Promotions", "Digital receipts"],
       icon: "💳",
-      image: "https://images.unsplash.com/photo-1563013544-824ae1b704d3?w=800&q=80"
+      image: "/pos one platform/Billing.webp"
     },
     {
       title: "Team Management",
       description: "Comprehensive user management with role-based access control and performance tracking for your entire team.",
       features: ["4-tier user roles", "Access control", "Performance tracking", "Biometric login"],
       icon: "👥",
-      image: "https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=800&q=80"
+      image: "/pos one platform/teammanagement.webp"
     },
     {
       title: "Business Intelligence",
       description: "Powerful analytics and reporting tools to help you make data-driven decisions and track business performance.",
       features: ["Real-time dashboards", "Custom reports", "Multi-format exports", "Trend analysis"],
       icon: "📊",
-      image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&q=80"
+      image: "/pos one platform/intelligence.webp"
     },
     {
       title: "Hardware Ready",
       description: "Seamless integration with all major POS hardware including printers, scanners, and payment terminals.",
       features: ["Plug-and-play setup", "All printer types", "Scanners & scales", "Cash drawers"],
       icon: "🖨️",
-      image: "https://images.unsplash.com/photo-1612815154858-60aa4c59eaa6?w=800&q=80"
+      image: "/pos one platform/hardware.webp"
     }
   ];
 

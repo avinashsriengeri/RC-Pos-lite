@@ -9,37 +9,38 @@ export default function AdvancedFeatures() {
       category: "Speed & Efficiency",
       title: "Keyboard & Touch Enabled",
       description: "Optimized for speed. Use keyboard shortcuts for lightning-fast billing or switch to touch mode for customer-facing displays.",
-      src: "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=800&h=600&fit=crop&auto=format&q=80"
+      src: "/proffsional choice/proffsional choice/keyboard touch.webp",
+      imageScale: "scale-100" // Zoom in this image
     },
     {
       category: "Transaction Processing",
       title: "Lightning-Fast Billing",
       description: "Process transactions in seconds. Barcode scanning, quick search, and smart suggestions keep your lines moving.",
-      src: "https://images.unsplash.com/photo-1556742031-c6961e8560b0?w=800&h=600&fit=crop&auto=format&q=80"
+      src: "/proffsional choice/proffsional choice/lightfast.webp"
     },
     {
       category: "Restaurant Solutions",
       title: "Kitchen Display System",
       description: "Multi-printer support for restaurants. Route orders to different kitchen stations automatically.",
-      src: "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&h=600&fit=crop&auto=format&q=80"
+      src: "/proffsional choice/proffsional choice/kitchendisplay.webp"
     },
     {
       category: "Business Analytics",
       title: "Advanced Reporting",
       description: "Comprehensive business insights. Track every metric that matters from sales trends to employee performance.",
-      src: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&h=600&fit=crop&auto=format&q=80"
+      src: "/proffsional choice/proffsional choice/advancereporting.webp"
     },
     {
       category: "Security",
       title: "Secure Role Permissions",
       description: "Granular access control. Define exactly what each user can see and do, protecting sensitive business data.",
-      src: "https://images.unsplash.com/photo-1563986768494-4dee2763ff3f?w=800&h=600&fit=crop&auto=format&q=80"
+      src: "/proffsional choice/proffsional choice/securerole.webp"
     },
     {
       category: "Multi-Store",
       title: "Multi-Location Ready",
       description: "Central dashboard for all locations. Monitor sales, inventory, and performance across your entire business empire.",
-      src: "https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=800&h=600&fit=crop&auto=format&q=80"
+      src: "/proffsional choice/proffsional choice/multilocationa.webp"
     }
   ];
 

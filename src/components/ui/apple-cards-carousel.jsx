@@ -137,7 +137,7 @@ export const Card = ({ card, index }) => {
       <img
         src={card.src}
         alt={card.title}
-        className="object-cover absolute z-10 inset-0 w-full h-full"
+        className={`object-cover absolute z-10 inset-0 w-full h-full ${card.imageScale || ''}`}
       />
     </div>
   );

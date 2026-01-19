@@ -32,7 +32,7 @@ export default function FeaturesBentoGrid() {
           <div className="relative z-10">
             <div className="mb-5">
               <img 
-                src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&q=80" 
+                src="/proffsional choice/proffsional choice/advancereporting.webp" 
                 alt="Offline POS System"
                 className="w-full h-44 object-cover rounded-2xl shadow-md"
               />
@@ -75,7 +75,7 @@ export default function FeaturesBentoGrid() {
           <div className="relative z-10">
             <div className="mb-4">
               <img 
-                src="https://images.unsplash.com/photo-1553413077-190dd305871c?w=600&q=80" 
+                src="/pos one platform/inventory.webp" 
                 alt="Inventory Management"
                 className="w-full h-32 object-cover rounded-xl shadow-sm"
               />
@@ -99,7 +99,7 @@ export default function FeaturesBentoGrid() {
           <div className="relative z-10">
             <div className="mb-4">
               <img 
-                src="https://images.unsplash.com/photo-1563013544-824ae1b704d3?w=600&q=80" 
+                src="/pos one platform/Billing.webp" 
                 alt="Payment Processing"
                 className="w-full h-32 object-cover rounded-xl shadow-sm"
               />
@@ -123,7 +123,7 @@ export default function FeaturesBentoGrid() {
           <div className="relative z-10">
             <div className="mb-5">
               <img 
-                src="https://images.unsplash.com/photo-1612815154858-60aa4c59eaa6?w=800&q=80" 
+                src="/pos one platform/hardware.webp" 
                 alt="POS Hardware"
                 className="w-full h-32 object-cover rounded-xl shadow-sm"
               />
@@ -158,7 +158,7 @@ export default function FeaturesBentoGrid() {
           <div className="relative z-10">
             <div className="mb-4">
               <img 
-                src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=600&q=80" 
+                src="/pos one platform/teammanagement.webp" 
                 alt="Team Management"
                 className="w-full h-32 object-cover rounded-xl shadow-sm"
               />
@@ -197,7 +197,7 @@ export default function FeaturesBentoGrid() {
           <div className="relative z-10">
             <div className="mb-6">
               <img 
-                src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&q=80" 
+                src="/pos one platform/intelligence.webp" 
                 alt="Business Analytics Dashboard"
                 className="w-full h-48 object-cover rounded-2xl shadow-md"
               />
@@ -259,7 +259,7 @@ export default function FeaturesBentoGrid() {
           <div className="relative z-10">
             <div className="mb-4">
               <img 
-                src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=600&q=80" 
+                src="/proffsional choice/proffsional choice/kitchendisplay.webp" 
                 alt="Restaurant Management"
                 className="w-full h-32 object-cover rounded-xl shadow-sm"
               />
@@ -282,7 +282,7 @@ export default function FeaturesBentoGrid() {
           <div className="relative z-10">
             <div className="mb-4">
               <img 
-                src="https://images.unsplash.com/photo-1579621970563-ebec7560ff3e?w=600&q=80" 
+                src="/proffsional choice/proffsional choice/lightfast.webp" 
                 alt="Cash Management"
                 className="w-full h-32 object-cover rounded-xl shadow-sm"
               />
@@ -326,7 +326,7 @@ export default function FeaturesBentoGrid() {
           <div className="relative z-10">
             <div className="mb-4">
               <img 
-                src="https://images.unsplash.com/photo-1556742044-3c52d6e88c62?w=600&q=80" 
+                src="/pos one platform/LicenceControl.webp" 
                 alt="Customer Management"
                 className="w-full h-32 object-cover rounded-xl shadow-sm"
               />
